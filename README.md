@@ -1,16 +1,14 @@
-## Hi there 👋
+👋
 
-<!--
-**robertomferretti360/robertomferretti360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ferretti & Associados
+Consultoria em gestão estratégica, governança, LGPD, compliance e inteligência artificial gerativa — Brasil e Uruguai, a partir de Lages, Santa Catarina.
+Aqui publicamos a curadoria viva de plataformas e IAs que testamos, usamos ou acompanhantes para clientes: cada ferragem com link, uso, análise e veredito — sem lista solta, sem propaganda.
+Comece por aqui
+ferretti-plataformas — 264 plataformas analisadas a partir de 728 links guardados ao longo dos anos: manter, integrar, substituir ou avaliar depois.
+ferretti-ia-negocios — 53 IAs + 23 plataformas de Finanças e Negócios, todas com link, uso, análise e veredito.
+Frentes em construção
+IA em sua empresa em 30 dias — agentes, automação e IA gerativa aplicadas ao negócio.
+Agentes e automação — n8n, CrewAI, Botpress + ManyChat.
+Governo e conformidade — estrutura, processos e LGPD com apoio de IA.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gestão estratégica, governo, LGPD, compliance e consultoria em IA gerativa — Brasil e Uruguai. Os repositórios agora são nossa curadoria viva de plataformas e ferramentas de IA, cada uma com link, uso, análise e veredito.
